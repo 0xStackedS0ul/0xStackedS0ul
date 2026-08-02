@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am 18 years old from Ukraine, and I study and work as a software engineer. I love technology and hate limits, so I can come up with anything to get around them. And I want to devote my entire profile to this.
+I am 19 years old from Ukraine, and I study and work as a software engineer. I love technology and hate limits, so I can come up with anything to get around them. And I want to devote my entire profile to this.
 
 
 ## 🌐 Socials:
